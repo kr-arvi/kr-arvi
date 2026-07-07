@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Arvind Kumar 👋
 
-<!--
-**kr-arvi/kr-arvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Engineering Student
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Full-Stack Web Development
+- 💻 Building real-world projects
+- 🚀 Interested in AI, Web Development, and Open Source
+- 📍 Gurugram, Haryana, India
+
+## Current Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+
+> More technologies will be added as I continue learning.
+
+## Current Goal
+
+Build useful projects, contribute to open source, and become a skilled Full-Stack Developer.
+
+---
+
+Thanks for visiting my profile!
